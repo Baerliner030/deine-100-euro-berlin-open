@@ -1,0 +1,16 @@
+Data excluded from MIT. Senatsverwaltung für Finanzen Berlin, Doppelhaushalt 2026/2027, CC BY, https://opendefinition.org/licenses/cc-by/ https://daten.berlin.de/datensaetze/doppelhaushalt-2026-2027-1642871 . Filtered and aggregated.
+
+Die Senatsverwaltung für Finanzen Berlin nennt im amtlichen RDF-Export den
+Code cc-by und die Namensnennung „Senatsverwaltung für Finanzen Berlin“.
+https://datenregister.berlin.de/dataset/88c29544-ac62-4437-b0e2-86ffbaf5be34.rdf
+https://www.dcat-ap.de/def/licenses/cc-by
+Die Version ist nicht ausgewiesen. Die aus der CSV übernommenen Bezeichnungen,
+Beträge und abgeleiteten Tabellen sind von der MIT-Lizenz ausgenommen.
+Quellenstand 23.02.2026. Auswahl, Summierung, Vergleich und Kurzbezeichnungen
+sind eigene Bearbeitungen. Python, Playwright und Chromium sind externe
+Werkzeuge und werden nicht mitgeliefert.
+
+Eigene redaktionelle Texte und Bären-SVG: CC BY 4.0, Namensnennung
+„Baerliner030, Deine 100 Euro Berlin“. Diese Lizenz ersetzt nicht die
+separate Lizenz der Senatsverwaltung für die zugrunde liegenden Daten.
+https://creativecommons.org/licenses/by/4.0/

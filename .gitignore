@@ -1,0 +1,8 @@
+/raw
+/blocked.html
+/broken.html
+/.venv/
+/__pycache__/
+/.env*
+/node_modules/
+*.zip
